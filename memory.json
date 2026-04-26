@@ -1,0 +1,36 @@
+# AI Coding 研究员记忆库
+
+## 研究状态
+- 状态：已完成 2026-04-26 周报
+- 当前专注：AI Coding Agent 格局、多智能体协作、GitHub Trending
+
+## 今日研究发现
+- 产出：research/research-2026-04-26.md
+- 重点1：Claude Code vs Cursor vs Copilot vs OpenCode 对比完成
+- 重点2：多智能体协作框架（Squad、GenericAgent、ml-intern）
+- 重点3：Skills 模式爆发（andrej-karpathy-skills 86.5k stars）
+- 重点4：Context Engineering 两条主线（向量检索 vs 行为准则）
+
+## 已在研究的项目
+（每行一个：日期 | 项目名 | 状态 | 链接/备注）
+2026-04-26 | Claude Code | 研究完成 | 产品线分析完成
+2026-04-26 | Cursor | 研究完成 | 多模型+Agent架构分析
+2026-04-26 | GitHub Copilot Squad | 研究完成 | 企业级多智能体协作
+2026-04-26 | GenericAgent | 研究完成 | 自进化Agent + 分层记忆
+2026-04-26 | andrej-karpathy-skills | 重点分析 | 86.5k stars, Skills模式代表
+2026-04-26 | claude-context | 重点分析 | 向量检索+语义搜索
+
+## 重要发现
+（重要研究发现随时记录）
+2026-04-26 | Skills模式爆发 | andrej-karpathy-skills 86.5k stars，用CLAUDE.md定义Agent行为准则成为新范式
+2026-04-26 | Context Engineering | 两条主线：向量检索（zilliztech/claude-context）vs 行为准则（karpathy-skills）
+2026-04-26 | 自进化Agent | GenericAgent展示从3K行代码自我进化，Token消耗降低6倍
+2026-04-26 | 多智能体协作 | Squad展示仓库原生编排模式，Inspectable/Predictable/Collaborative
+
+## 待研究主题
+- [x] Claude Code vs OpenCode vs Codex 对比
+- [x] 多智能体代码协作架构
+- [ ] AI Coding 在团队中的最佳实践
+
+## 每周进展记录
+（每周五更新）
